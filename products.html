@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm - Minh Phu1 Mobile</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Same Nav -->
+    <nav class="nav-container">
+        <div class="nav-content">
+            <a href="index.html" class="brand-logo">Minh Phu1 Mobile</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="about.html">Giới thiệu</a></li>
+                <li><a href="products.html" style="color: var(--accent);">Sản phẩm</a></li>
+                <li><a href="services.html">Dịch vụ</a></li>
+                <li><a href="contact.html">Liên hệ</a></li>
+            </ul>
+            <div class="nav-icons">
+                 <a href="#"><i class="fas fa-search"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="section-container" style="margin-top: 60px;">
+        <h1 class="section-title">Tất cả sản phẩm</h1>
+        <div class="product-grid">
+            <!-- Repeated Product Items -->
+            <div class="card">
+                <h3>iPhone 14 Pro Max</h3>
+                <p>Tím đậm sang trọng</p>
+                <img src="https://picsum.photos/300/300?random=4" alt="Product">
+                <span class="price">26.500.000₫</span>
+                <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+            <div class="card">
+                <h3>iPhone 13</h3>
+                <p>Giá trị vượt trội</p>
+                <img src="https://picsum.photos/300/300?random=5" alt="Product">
+                <span class="price">15.990.000₫</span>
+                <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+            <div class="card">
+                <h3>AirPods Pro 2</h3>
+                <p>Âm thanh đỉnh cao</p>
+                <img src="https://picsum.photos/300/300?random=6" alt="Product">
+                <span class="price">5.200.000₫</span>
+                <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+            <div class="card">
+                <h3>MacBook Air M2</h3>
+                <p>Mỏng nhẹ không tưởng</p>
+                <img src="https://picsum.photos/300/300?random=7" alt="Product">
+                <span class="price">27.000.000₫</span>
+                <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+             <div class="card">
+                <h3>Samsung Z Flip 5</h3>
+                <p>Gập mở tương lai</p>
+                <img src="https://picsum.photos/300/300?random=8" alt="Product">
+                <span class="price">19.000.000₫</span>
+                <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+             <div class="card">
+                <h3>Apple Watch Ultra</h3>
+                <p>Phiêu lưu mọi nơi</p>
+                <img src="https://picsum.photos/300/300?random=9" alt="Product">
+                <span class="price">18.500.000₫</span>
+                <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot & Script -->
+    <div id="chatbot-btn" class="chatbot-btn"><i class="fas fa-comment-dots fa-lg"></i></div>
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header"><span>Trợ lý ảo</span><span id="close-chat" style="cursor:pointer;">&times;</span></div>
+        <div id="chat-messages" class="chat-messages"><div class="msg ai">Chào bạn! Bạn cần tư vấn sản phẩm nào?</div></div>
+        <div class="chat-input"><input type="text" id="chat-input"><button id="send-btn">Gửi</button></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
